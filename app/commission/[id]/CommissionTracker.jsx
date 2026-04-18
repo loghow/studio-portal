@@ -32,7 +32,7 @@ export default function CommissionTracker({ commission }) {
         {/* Header */}
         <div className="flex items-start justify-between mb-10">
           <div>
-            <img src="/portal_header.png" alt="Commission Portal" className="h-12 w-auto mb-3" />
+            <img src="/portal_header.png" alt="Commission Portal" className="h-6 md:h-12 w-auto mb-3" />
             <h1 className="text-3xl font-semibold text-stone-800">{fields['Commission Name']}</h1>
             <p className="text-stone-500 mt-1">for {fields['Client Name']}</p>
             {lastUpdated && (
